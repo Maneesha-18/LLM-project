@@ -1,0 +1,18 @@
+# --- Web UI Framework ---
+streamlit          # Core framework for building the interactive web application interface
+
+# --- Image Processing & Computer Vision ---
+opencv-python      # For image manipulation, color space conversions, and skin analysis features
+pillow             # Image processing library for handling image uploads and Streamlit display
+
+# --- Machine Learning & Data Science ---
+tensorflow         # Deep learning framework used for AI model inference and skin condition detection
+scikit-learn       # Machine learning library used for data preprocessing and recommendation logic
+numpy              # Fundamental package for handling arrays, matrices, and image pixel data
+
+# --- Database & Storage ---
+pymongo            # MongoDB driver for storing survey data, user profiles, or dataset metadata
+
+# --- Visualization & Reporting ---
+matplotlib         # Plotting library for generating analytics charts and data visualizations
+fpdf2              # Generating downloadable PDF reports for skincare routines and recommendations
